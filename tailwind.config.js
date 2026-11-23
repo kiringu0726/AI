@@ -1,0 +1,111 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        "surface": "#0f131d",
+        "surface-dim": "#0f131d",
+        "surface-bright": "#353944",
+        "surface-container-lowest": "#0a0e18",
+        "surface-container-low": "#171b26",
+        "surface-container": "#1c1f2a",
+        "surface-container-high": "#262a35",
+        "surface-container-highest": "#313540",
+        "surface-variant": "#313540",
+        "on-surface": "#dfe2f1",
+        "on-surface-variant": "#cbc3d7",
+        "inverse-surface": "#dfe2f1",
+        "inverse-on-surface": "#2c303b",
+        "outline": "#958ea0",
+        "outline-variant": "#494454",
+        "surface-tint": "#d0bcff",
+        "primary": "#d0bcff",
+        "on-primary": "#3c0091",
+        "primary-container": "#a078ff",
+        "on-primary-container": "#340080",
+        "inverse-primary": "#6d3bd7",
+        "secondary": "#ffb0cd",
+        "on-secondary": "#640039",
+        "secondary-container": "#aa0266",
+        "on-secondary-container": "#ffbad3",
+        "tertiary": "#cebdff",
+        "on-tertiary": "#381385",
+        "tertiary-container": "#9b7fed",
+        "on-tertiary-container": "#31057e",
+        "error": "#ffb4ab",
+        "on-error": "#690005",
+        "error-container": "#93000a",
+        "on-error-container": "#ffdad6",
+        "background": "#0f131d",
+        "on-background": "#dfe2f1",
+        // Spec design colors
+        "lavender": "#A78BFA",
+        "sakura": "#F9A8D4",
+        "midnight": "#111827",
+        "card-dark": "#1F2937",
+        "white-pure": "#F9FAFB",
+        "gray-muted": "#9CA3AF"
+      },
+      borderRadius: {
+        "sm": "0.25rem",
+        "DEFAULT": "0.5rem",
+        "md": "0.75rem",
+        "lg": "1rem",
+        "xl": "1.25rem",
+        "2xl": "1.5rem",
+        "3xl": "2rem",
+        "full": "9999px"
+      },
+      spacing: {
+        "space-xs": "0.25rem",
+        "space-sm": "0.5rem",
+        "space-md": "1rem",
+        "space-lg": "1.5rem",
+        "space-xl": "2.5rem",
+        "gutter": "1.5rem",
+        "gutter-mobile": "1rem",
+        "margin": "3rem",
+        "margin-mobile": "1.25rem"
+      },
+      fontFamily: {
+        "display": ["Sora", "Noto Sans TC", "sans-serif"],
+        "headline-lg": ["Sora", "Noto Sans TC", "sans-serif"],
+        "headline-md": ["Sora", "Noto Sans TC", "sans-serif"],
+        "headline-sm": ["Sora", "Noto Sans TC", "sans-serif"],
+        "title-md": ["Sora", "Noto Sans TC", "sans-serif"],
+        "body-lg": ["Noto Sans", "Noto Sans TC", "sans-serif"],
+        "body-md": ["Noto Sans", "Noto Sans TC", "sans-serif"],
+        "body-sm": ["Noto Sans", "Noto Sans TC", "sans-serif"],
+        "label-lg": ["Space Grotesk", "Noto Sans TC", "sans-serif"],
+        "label-md": ["Space Grotesk", "Noto Sans TC", "sans-serif"],
+        "label-sm": ["Space Grotesk", "Noto Sans TC", "sans-serif"],
+      },
+      boxShadow: {
+        'glow-primary': '0 0 24px rgba(160, 120, 255, 0.45)',
+        'glow-secondary': '0 0 24px rgba(255, 176, 205, 0.45)',
+        'glow-cyan': '0 0 24px rgba(56, 189, 248, 0.45)',
+        'neon-border': '0 0 16px -2px rgba(255, 176, 205, 0.5)',
+      },
+      keyframes: {
+        float: {
+          '0%, 100%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+        pulseGlow: {
+          '0%, 100%': { opacity: '0.4' },
+          '50%': { opacity: '0.8' },
+        }
+      },
+      animation: {
+        'float-slow': 'float 5s ease-in-out infinite',
+        'pulse-glow': 'pulseGlow 4s ease-in-out infinite',
+      }
+    },
+  },
+  plugins: [],
+};
