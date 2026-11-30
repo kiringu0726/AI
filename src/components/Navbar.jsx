@@ -39,7 +39,7 @@ export default function Navbar({ activeSection }) {
               {PORTFOLIO_INFO.brand}
             </span>
             <span className="font-label-sm text-label-sm text-secondary tracking-widest">
-              {PORTFOLIO_INFO.nameZh} / {PORTFOLIO_INFO.subTitle}
+              {PORTFOLIO_INFO.subTitle}
             </span>
           </div>
         </a>

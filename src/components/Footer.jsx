@@ -17,7 +17,7 @@ export default function Footer() {
               filter_vintage
             </span>
             <span className="font-title-md text-title-md text-on-surface font-bold">
-              {PORTFOLIO_INFO.brand} / {PORTFOLIO_INFO.nameZh}
+              {PORTFOLIO_INFO.brand}
             </span>
           </div>
           <p className="font-body-sm text-body-sm text-on-surface-variant font-mono">

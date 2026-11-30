@@ -15,7 +15,7 @@ export default function AboutMe() {
             <div className="relative w-full aspect-square overflow-hidden bg-surface-container-lowest">
               <img
                 src={PORTFOLIO_INFO.avatarImg}
-                alt="Aoyama Yuki Anime Artist Self Portrait"
+                alt="41248433徐志安 Anime Artist Self Portrait"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
@@ -27,7 +27,7 @@ export default function AboutMe() {
                 ABOUT THE ARTIST
               </span>
               <h3 className="font-headline-md text-2xl font-bold text-on-surface mt-1">
-                {PORTFOLIO_INFO.nameZh} ({PORTFOLIO_INFO.brand})
+                {PORTFOLIO_INFO.brand}
               </h3>
               <p className="font-body-sm text-body-sm text-on-surface-variant mt-2 leading-relaxed">
                 {PORTFOLIO_INFO.shortBio}
@@ -77,7 +77,7 @@ export default function AboutMe() {
               </span>
             </div>
             <h2 className="font-headline-lg text-2xl sm:text-3xl font-bold text-on-surface">
-              Hi! I'm Aoyama Yuki, a passionate 2D Artist & Character Designer.
+              Hi! I'm 41248433徐志安, a passionate 2D Artist & Character Designer.
             </h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant mt-4 leading-relaxed">
               {PORTFOLIO_INFO.bio}

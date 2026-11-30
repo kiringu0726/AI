@@ -1,5 +1,6 @@
 import React from 'react';
 import { PORTFOLIO_INFO } from '../data/portfolioData';
+import kspImg from '../KSP.jpg';
 
 export default function Hero() {
   return (
@@ -25,10 +26,7 @@ export default function Hero() {
           {/* Name & Titles */}
           <div className="flex flex-col">
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl text-on-surface tracking-tight font-bold">
-              {PORTFOLIO_INFO.brand}{' '}
-              <span className="text-primary font-headline-lg text-2xl sm:text-3xl block md:inline font-normal">
-                ({PORTFOLIO_INFO.nameZh})
-              </span>
+              {PORTFOLIO_INFO.brand}
             </h1>
 
             {/* Speciality Badges */}
@@ -109,8 +107,8 @@ export default function Hero() {
 
           <div className="relative w-full max-w-md aspect-square rounded-3xl overflow-hidden bg-surface-container border border-primary/20 shadow-[0_0_40px_rgba(160,120,255,0.28)] group">
             <img
-              src={PORTFOLIO_INFO.avatarImg}
-              alt="Aoyama Yuki Cyberpunk Digital Artist Avatar"
+              src={kspImg}
+              alt="41248433徐志安 Cyberpunk Digital Artist Avatar"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
 

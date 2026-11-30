@@ -1,6 +1,6 @@
 export const PORTFOLIO_INFO = {
-  brand: "AOYAMA YUKI",
-  nameZh: "青山 雪",
+  brand: "41248433徐志安",
+  nameZh: "41248433徐志安",
   subTitle: "CONCEPT ART & 2D ILLUSTRATION",
   roles: ["2D Illustrator", "Character Designer", "Digital Concept Artist"],
   sloganEn: "Bringing imagination to life through 2D art.",

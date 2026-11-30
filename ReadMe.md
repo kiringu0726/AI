@@ -1,6 +1,6 @@
 # Anime Art Portfolio｜個人 2D 創作作品集網站
 
-> **Aoyama Yuki (青山 雪) - Concept Art & 2D Illustration Portfolio**  
+> **41248433徐志安 - Concept Art & 2D Illustration Portfolio**  
 > 基於 React、Vite、Tailwind CSS 與 Google Stitch 設計規範打造之高質感個人動漫插畫與概念美術作品集網站。
 
 ---
